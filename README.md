@@ -4,6 +4,50 @@ The raw data and code behind the story [What 12 Months Of Record-Setting Tempera
 
 #### Code
 
+# 🌦️ U.S. Weather History – Analysis & Visualization
+
+## 📌 Objective
+Collect, clean and visualize one year of daily weather data (July 2014 – June 2015) for major U.S. cities to compare actual temperatures against historical averages and records.
+
+## 📂 Dataset
+Daily weather records for 11 U.S. weather stations, one CSV file per station:
+
+| File | City |
+|------|------|
+| KCLT | Charlotte, NC |
+| KCQT | Los Angeles, CA |
+| KHOU | Houston, TX |
+| KIND | Indianapolis, IN |
+| KJAX | Jacksonville, FL |
+| KMDW | Chicago, IL |
+| KNYC | New York, NY |
+| KPHL | Philadelphia, PA |
+| KPHX | Phoenix, AZ |
+| KSAF | Santa Fe, NM |
+| KSEA | Seattle, WA |
+
+**Columns include:** date, actual min/mean/max temperature, average min/max temperature, record min/max temperature (and the year it was set), actual/average/record precipitation.
+
+## 🛠 Tools Used
+Python • Pandas • Matplotlib • BeautifulSoup • Requests
+
+## ⚙️ Project Workflow
+1. **`wunderground_scraper.py`** – scrapes daily weather history pages from Weather Underground
+2. **`wunderground_parser.py`** – parses the raw HTML into clean, structured CSV files
+3. **`visualize_weather.py`** – creates a yearly temperature chart for each city showing record highs/lows, normal range and actual daily temperatures
+
+## 📊 Key Insights
+- Visualizes how each day's temperature compared to the **historical normal and record range**
+- Highlights days when cities **broke temperature records**
+- Shows strong regional differences, e.g. Phoenix's extreme summer highs compared with Seattle's mild climate
+
+## 🙏 Credits
+Original data and code from FiveThirtyEight's story *"What 12 Months of Record-Setting Temperatures Looks Like Across the U.S."* I used it to practice web scraping, data parsing and visualization.
+
+## 🚀 Next Steps
+- Add a Jupyter notebook with EDA across all cities
+- Build a regression model to predict daily temperature from historical patterns
+
 Code file | Description
 ---|---------
 `wunderground_scraper.py` | Downloades weather data web pages from Weather Underground
